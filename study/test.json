@@ -1,0 +1,56 @@
+{
+ "half": "test",
+ "lists": 9,
+ "files": 32,
+ "unreadable": [],
+ "parts": 4415,
+ "advisories": 833,
+ "questions": 13005,
+ "exposed_by_osv": 1221,
+ "as written": {
+  "bomquery": {
+   "said": 1221,
+   "right": 1221,
+   "missed": 0,
+   "wrong": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "numbers only": {
+   "said": 1218,
+   "right": 1218,
+   "missed": 3,
+   "wrong": 0,
+   "precision": 1.0,
+   "recall": 0.9975
+  },
+  "text search": {
+   "said": 2750,
+   "right": 1221,
+   "missed": 0,
+   "wrong": 1529,
+   "precision": 0.444,
+   "recall": 1.0
+  }
+ },
+ "damaged": {
+  "bomquery": {
+   "said": 1175,
+   "right": 1156,
+   "missed": 65,
+   "wrong": 19,
+   "precision": 0.9838,
+   "recall": 0.9468
+  },
+  "exact name": {
+   "said": 803,
+   "right": 803,
+   "missed": 418,
+   "wrong": 0,
+   "precision": 1.0,
+   "recall": 0.6577
+  }
+ },
+ "slowest_question_ms": 2.7,
+ "typical_question_ms": 0.15
+}

@@ -1,0 +1,114 @@
+{
+ "id": "GHSA-jf85-cpcp-j695",
+ "summary": "Prototype Pollution in lodash",
+ "published": "2019-07-10T19:45:23Z",
+ "modified": "2026-09-10T03:47:55.238868631Z",
+ "aliases": [
+  "CVE-2019-10744"
+ ],
+ "database_specific": {
+  "severity": "CRITICAL"
+ },
+ "affected": [
+  {
+   "package": {
+    "name": "lodash",
+    "ecosystem": "npm",
+    "purl": "pkg:npm/lodash"
+   },
+   "ranges": [
+    {
+     "type": "SEMVER",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "4.17.12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "package": {
+    "name": "lodash-es",
+    "ecosystem": "npm",
+    "purl": "pkg:npm/lodash-es"
+   },
+   "ranges": [
+    {
+     "type": "SEMVER",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "4.17.14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "package": {
+    "name": "lodash-amd",
+    "ecosystem": "npm",
+    "purl": "pkg:npm/lodash-amd"
+   },
+   "ranges": [
+    {
+     "type": "SEMVER",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "4.17.13"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "package": {
+    "name": "lodash.defaultsdeep",
+    "ecosystem": "npm",
+    "purl": "pkg:npm/lodash.defaultsdeep"
+   },
+   "ranges": [
+    {
+     "type": "SEMVER",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "4.6.1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "package": {
+    "name": "lodash-rails",
+    "ecosystem": "RubyGems",
+    "purl": "pkg:gem/lodash-rails"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "4.17.12"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
